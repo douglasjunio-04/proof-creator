@@ -25,7 +25,6 @@ export interface RenderStrings {
   likes: (n: number) => string;
   addComment: string;
   verifiedPurchase: string;
-  demoLabel: string;
   activeNow: string;
   page: (n: number) => string;
   encryption: string;
@@ -58,7 +57,6 @@ const pt = (europe: boolean): RenderStrings => ({
   likes: (n) => `${n.toLocaleString(europe ? "pt-PT" : "pt-BR")} ${n === 1 ? "curtida" : europe ? "gostos" : "curtidas"}`,
   addComment: "Adicione um comentário...",
   verifiedPurchase: "Compra verificada",
-  demoLabel: "SIMULAÇÃO · CONTEÚDO DEMONSTRATIVO",
   activeNow: "Ativo(a) agora",
   page: (n) => `${n} ${n === 1 ? "página" : "páginas"}`,
   encryption: "As mensagens e as chamadas são protegidas com a criptografia de ponta a ponta.",
@@ -94,7 +92,6 @@ const STRINGS: Record<Locale, RenderStrings> = {
     likes: (n) => `${n.toLocaleString("en")} ${n === 1 ? "like" : "likes"}`,
     addComment: "Add a comment...",
     verifiedPurchase: "Verified purchase",
-    demoLabel: "SIMULATION · DEMO CONTENT",
     activeNow: "Active now",
     page: (n) => `${n} ${n === 1 ? "page" : "pages"}`,
     encryption: "Messages and calls are end-to-end encrypted.",
@@ -126,7 +123,6 @@ const STRINGS: Record<Locale, RenderStrings> = {
     likes: (n) => `${n.toLocaleString("es")} Me gusta`,
     addComment: "Añade un comentario...",
     verifiedPurchase: "Compra verificada",
-    demoLabel: "SIMULACIÓN · CONTENIDO DEMOSTRATIVO",
     activeNow: "Activo(a) ahora",
     page: (n) => `${n} ${n === 1 ? "página" : "páginas"}`,
     encryption: "Los mensajes y las llamadas están cifrados de extremo a extremo.",

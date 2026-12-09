@@ -7,7 +7,7 @@ import { WhatsAppMessages, WhatsAppScreen, waPalette } from "@/components/whatsa
 import { InstagramDirectScreen, InstagramMessages, igPalette } from "@/components/instagram/InstagramDirect";
 import { CommentsList, InstagramCommentsScreen } from "@/components/comments/InstagramComments";
 import { ReviewCard, ReviewScreen } from "@/components/reviews/ReviewCard";
-import { DemoBadge, RenderProvider, makeCtx, type RenderCtx } from "./render-context";
+import { RenderProvider, makeCtx, type RenderCtx } from "./render-context";
 
 function screenColors(doc: SocialProofDoc) {
   const dark = doc.theme === "dark";
@@ -46,7 +46,7 @@ function Inner({ doc, scope, withFrame }: { doc: SocialProofDoc; scope: ExportSc
     // A barra de status do iPhone usa contraste com o fundo do app.
     const device = { ...doc.device, appearance: doc.platform === "instagram-comments" && doc.conversation.commentsLayout === "sheet" ? ("dark" as const) : doc.device.appearance };
     return (
-      <DeviceRenderer device={device} withFrame={withFrame} screenBackground={c.screen} statusBackground={c.status} overlay={<DemoBadge bottom={doc.platform === "instagram-comments" && doc.conversation.commentsLayout === "sheet" && doc.conversation.showComposer ? 150 : doc.conversation.showComposer || doc.platform === "review" ? 96 : 40} />}>
+      <DeviceRenderer device={device} withFrame={withFrame} screenBackground={c.screen} statusBackground={c.status}>
         <PlatformScreen doc={doc} />
       </DeviceRenderer>
     );
@@ -55,7 +55,6 @@ function Inner({ doc, scope, withFrame }: { doc: SocialProofDoc; scope: ExportSc
     return (
       <div style={{ width: spec.width, background: dark ? "#000" : "#fff", borderRadius: 16, overflow: "hidden" }}>
         <CommentsList doc={doc} standalone />
-        <DemoBadge position="inline" />
       </div>
     );
   }
@@ -63,7 +62,6 @@ function Inner({ doc, scope, withFrame }: { doc: SocialProofDoc; scope: ExportSc
     return (
       <div style={{ width: spec.width, padding: 16 }}>
         <ReviewCard doc={doc} />
-        <DemoBadge position="inline" />
       </div>
     );
   }
@@ -72,7 +70,6 @@ function Inner({ doc, scope, withFrame }: { doc: SocialProofDoc; scope: ExportSc
     <div style={{ width: spec.width, display: "flex", flexDirection: "column", overflow: "hidden" }}>
       {doc.platform === "whatsapp" ? <WhatsAppMessages doc={doc} pal={waPalette(dark)} /> : <InstagramMessages doc={doc} pal={igPalette(dark)} />}
       <div style={{ background: doc.platform === "whatsapp" ? waPalette(dark).wall : igPalette(dark).bg }}>
-        <DemoBadge position="inline" />
       </div>
     </div>
   );

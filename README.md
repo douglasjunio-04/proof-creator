@@ -25,7 +25,7 @@ Tudo funciona **no navegador, sem servidor, sem APIs externas e sem IA**. Os dad
 ### Depoimento autêntico × simulação
 
 - **Autêntico:** importe a conversa exportada do WhatsApp (`.txt`) ou anexe a captura original e transcreva. Ao concluir a importação o conteúdo original é **congelado** (cópia imutável). A partir daí não é possível adicionar conteúdo novo; correções de texto, ocultações, reordenação e privacidade ficam no **histórico de alterações** (antes/depois), com opção de restaurar o original. A exportação exige **origem** e **autorização de uso** registradas.
-- **Simulação:** personalização total, mas toda exportação leva o selo **“Simulação · Conteúdo demonstrativo”**, que não pode ser removido. Uma simulação nunca pode ser convertida em autêntica (o contrário é permitido). “Compra verificada” só aparece em avaliações autênticas. Templates são sempre demonstrativos, e salvar um depoimento autêntico como template não copia o seu conteúdo.
+- **Simulação:** personalização total para testes de layout. Uma simulação nunca pode ser convertida em autêntica (o contrário é permitido). “Compra verificada” só aparece em avaliações autênticas. Templates são sempre demonstrativos, e salvar um depoimento autêntico como template não copia o seu conteúdo.
 
 ## Requisitos
 

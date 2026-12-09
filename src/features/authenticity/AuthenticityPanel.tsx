@@ -110,7 +110,7 @@ export function AuthenticityPanel({ doc }: { doc: SocialProofDoc }) {
     return (
       <Section title="Modo demonstração" icon={<FlaskConical className="h-3.5 w-3.5" />}>
         <div className="rounded-md border border-warn/30 bg-warn/5 px-3 py-2.5 text-[12px] leading-relaxed text-muted">
-          Esta prova é uma <b className="text-warn">simulação</b> para prototipagem e testes de layout. Todas as exportações levam o selo “Simulação · Conteúdo demonstrativo”, que não pode ser removido.
+          Esta prova é uma <b className="text-warn">simulação</b> para prototipagem e testes de layout.
           <br />
           Para usar um depoimento real, crie uma nova prova em <b>modo autêntico</b> e importe o original.
         </div>
@@ -241,7 +241,7 @@ export function AuthenticityPanel({ doc }: { doc: SocialProofDoc }) {
         <button
           className="text-[11px] text-dim underline-offset-2 hover:text-muted hover:underline"
           onClick={() => {
-            if (confirmText("Converter em simulação? A prova passará a levar o selo de conteúdo demonstrativo e não poderá voltar a ser autêntica.")) setMode("demo");
+            if (confirmText("Converter em simulação? A prova não poderá voltar a ser autêntica.")) setMode("demo");
           }}
         >
           Converter em simulação

@@ -84,7 +84,7 @@ export function NewDocDialog({ open, onClose, initialPlatform }: { open: boolean
               <div className="flex items-center gap-2 text-[12.5px] font-semibold">
                 <FlaskConical className="h-4 w-4 text-warn" /> Simulação
               </div>
-              <div className="mt-1 text-[11.5px] leading-snug text-muted">Conversa fictícia para testar layouts e demonstrações internas. Toda exportação leva o selo de conteúdo demonstrativo.</div>
+              <div className="mt-1 text-[11.5px] leading-snug text-muted">Conversa fictícia para testar layouts e demonstrações internas.</div>
             </button>
           </div>
         </div>
@@ -237,7 +237,7 @@ export function ProjectManager() {
               <EmptyState
                 icon={<FolderKanban className="h-5 w-5" />}
                 title="Nenhuma prova aqui ainda"
-                text="Crie uma prova escolhendo a plataforma, importe um depoimento autêntico ou monte uma simulação identificada, escolha um template e personalize."
+                text="Crie uma prova escolhendo a plataforma, importe um depoimento autêntico ou monte uma simulação, escolha um template e personalize."
                 action={
                   <Button variant="primary" onClick={() => setNewOpen(true)}>
                     <Plus className="h-3.5 w-3.5" /> Nova prova

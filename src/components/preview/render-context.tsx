@@ -93,22 +93,6 @@ export function MediaSlot({ mediaId, width, height, radius = 0, label, fit = "co
   );
 }
 
-/** Selo obrigatório de simulação. Não pode ser desativado em documentos demonstrativos. */
-export function DemoBadge({ position = "bottom", bottom = 96 }: { position?: "bottom" | "inline"; bottom?: number }) {
-  const { doc, s } = useRender();
-  if (doc.mode !== "demo") return null;
-  const badge = (
-    <div
-      data-demo-badge="true"
-      style={{ background: "rgba(40,40,44,0.86)", color: "#fff", fontFamily: IOS_FONT, fontSize: 12, fontWeight: 700, letterSpacing: 0.6, padding: "7px 12px", borderRadius: 8, textAlign: "center", boxShadow: "0 2px 10px rgba(0,0,0,0.25)", whiteSpace: "nowrap" }}
-    >
-      {s.demoLabel}
-    </div>
-  );
-  if (position === "inline") return <div style={{ display: "flex", justifyContent: "center", padding: "10px 0" }}>{badge}</div>;
-  return <div style={{ position: "absolute", left: 0, right: 0, bottom, display: "flex", justifyContent: "center", zIndex: 40, pointerEvents: "none" }}>{badge}</div>;
-}
-
 /** Wrapper clicável usado no editor para selecionar elementos. */
 export function Selectable({ id, children, style }: { id: string; children: React.ReactNode; style?: CSSProperties }) {
   const { interactive, selectedIds, onSelect } = useRender();

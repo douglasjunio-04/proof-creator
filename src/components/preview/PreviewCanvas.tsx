@@ -135,7 +135,6 @@ export function PreviewCanvas() {
   const footer = (
     <div className="flex h-8 shrink-0 items-center justify-center border-t border-line bg-panel text-[11.5px] text-dim">
       {spec.label} · {spec.width * spec.nativeScale} × {spec.height * spec.nativeScale} px
-      {doc.mode === "demo" && <span className="ml-3 text-warn">Simulação: o selo de conteúdo demonstrativo é obrigatório na exportação</span>}
     </div>
   );
 

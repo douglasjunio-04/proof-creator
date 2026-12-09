@@ -221,7 +221,6 @@ export function ExportDialog() {
               <div className="mt-1 text-dim">Resolva na aba Autenticidade.</div>
             </div>
           )}
-          {doc.mode === "demo" && <div className="rounded-md border border-line bg-panel-2 px-3 py-2 text-[12px] text-muted">Simulação: o selo “Simulação · Conteúdo demonstrativo” é incluído na imagem e não pode ser removido.</div>}
           <ExportSettingsForm doc={doc} />
         </div>
         <div className="space-y-3">

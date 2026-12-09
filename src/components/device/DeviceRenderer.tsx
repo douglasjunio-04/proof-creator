@@ -71,14 +71,12 @@ export function DeviceRenderer({
   screenBackground,
   statusBackground,
   withFrame,
-  overlay,
 }: {
   device: DeviceSettings;
   children: ReactNode;
   screenBackground: string;
   statusBackground?: string;
   withFrame?: boolean;
-  overlay?: ReactNode;
 }) {
   const spec = getDevice(device.model);
   const frame = withFrame ?? device.showFrame;
@@ -108,7 +106,6 @@ export function DeviceRenderer({
       {device.dynamicIsland && <DynamicIsland device={device} />}
       <div style={{ flex: 1, minHeight: 0, position: "relative", display: "flex", flexDirection: "column" }}>{children}</div>
       {device.homeIndicator && <HomeIndicator device={device} />}
-      {overlay}
     </div>
   );
   if (!frame) return inner;
